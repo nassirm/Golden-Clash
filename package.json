@@ -1,0 +1,22 @@
+{
+  "name": "golden-clash-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Golden Clash predictions app with Express, SQLite, login, admin match management, locked predictions, and rankings.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:scoring": "node test-scoring.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

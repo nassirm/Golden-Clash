@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الكلاش الذهبي 2026</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <section id="authScreen" class="auth-screen">
+    <div class="panel auth-card">
+      <div class="auth-hero">
+        <div class="brand-mark">ك</div>
+        <h1>الكلاش الذهبي 2026</h1>
+        <p class="subtitle">تطبيق عالمي لتوقع نتائج المباريات مع قاعدة بيانات SQLite وباك إند مركزي.</p>
+        <div class="grid two auth-notes">
+          <div class="card"><strong>توقع واحد فقط</strong><p class="muted tiny">بعد الإرسال لا يستطيع المتسابق تعديل توقعه لنفس المباراة.</p></div>
+        </div>
+      </div>
+      <div class="auth-form">
+        <div class="tabs">
+          <button id="loginTab" class="tab active" type="button">تسجيل الدخول</button>
+          <button id="registerTab" class="tab" type="button">حساب جديد</button>
+        </div>
+        <form id="loginForm" class="form-stack">
+          <input id="loginUsername" autocomplete="username" placeholder="اسم المستخدم" required>
+          <input id="loginPassword" type="password" autocomplete="current-password" placeholder="كلمة المرور" required>
+          <button class="btn-primary" type="submit">دخول</button>
+        </form>
+        <form id="registerForm" class="form-stack hidden">
+          <input id="registerName" placeholder="الاسم الظاهر في الترتيب" required>
+          <input id="registerUsername" autocomplete="username" placeholder="اسم المستخدم بالإنجليزية" required>
+          <input id="registerPassword" type="password" autocomplete="new-password" placeholder="كلمة المرور" minlength="4" required>
+          <button class="btn-primary" type="submit">إنشاء الحساب</button>
+        </form>
+        <div id="authMessage" class="message tiny"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="appScreen" class="hidden">
+    <header class="wrap app-header">
+      <div class="brand">
+        <div class="brand-mark">ك</div>
+        <div>
+          <h1>الكلاش الذهبي 2026</h1>
+          <p class="subtitle">إدارة المباريات والتوقعات والترتيب من قاعدة واحدة لكل المتسابقين.</p>
+        </div>
+      </div>
+      <button id="logoutBtn" class="btn-ghost" type="button">خروج</button>
+    </header>
+
+    <div class="wrap shell">
+      <aside class="panel side">
+        <div class="nav-list">
+          <button class="nav-btn active" data-view="dashboardView">⌂ الرئيسية</button>
+          <button class="nav-btn" data-view="predictionsView">✓ توقعاتي</button>
+          <button class="nav-btn" data-view="groupPredictionsView">☷ توقع المجموعات</button>
+          <button class="nav-btn" data-view="rankingView">★ الترتيب</button>
+          <button class="nav-btn admin-only" data-view="adminMatchesView">＋ إضافة مباراة</button>
+          <button class="nav-btn admin-only" data-view="adminResultsView">⚑ النتائج</button>
+          <button class="nav-btn admin-only" data-view="adminGroupsView">▦ إدارة المجموعات</button>
+          <button class="nav-btn admin-only" data-view="adminUsersView">◇ المستخدمون</button>
+          <button class="nav-btn admin-only" data-view="adminPredictionsView">☷ كل التوقعات</button>
+        </div>
+        <div class="session-card">
+          <div class="tiny muted">المستخدم الحالي</div>
+          <strong id="sessionName"></strong>
+          <div id="sessionRole" class="badge"></div>
+        </div>
+      </aside>
+
+      <main class="panel main">
+        <section id="dashboardView" class="view active"></section>
+        <section id="predictionsView" class="view"></section>
+        <section id="groupPredictionsView" class="view"></section>
+        <section id="rankingView" class="view"></section>
+        <section id="adminMatchesView" class="view"></section>
+        <section id="adminResultsView" class="view"></section>
+        <section id="adminGroupsView" class="view"></section>
+        <section id="adminUsersView" class="view"></section>
+        <section id="adminPredictionsView" class="view"></section>
+      </main>
+    </div>
+  </section>
+
+  <script src="/app.js"></script>
+</body>
+</html>
